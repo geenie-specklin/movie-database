@@ -18,3 +18,5 @@ build/
 .env
 .venv/
 venv/
+frontend/node_modules/
+*.db
