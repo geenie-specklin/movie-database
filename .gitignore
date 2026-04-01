@@ -20,3 +20,7 @@ build/
 venv/
 frontend/node_modules/
 *.db
+backend/node_modules/
+*.db
+*.db-*
+app.config.timestamp_*.js
